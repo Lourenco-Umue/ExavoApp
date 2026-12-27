@@ -1,11 +1,29 @@
-<div align="center">
+# EXAVO — Plataforma Académica Angolana
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Desenvolvido e idealizado por Lourenço Umue.**
 
-  <h1>Built with AI Studio</h2>
+## Autoria Oficial
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Criador:** Lourenço Umue
+- **Idealizador:** Lourenço Umue
+- **Desenvolvedor principal:** Lourenço Umue
+- **Autoria do projecto:** Lourenço Umue
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Sobre a Plataforma
 
-</div>
+A EXAVO é uma plataforma educativa e criativa destinada a estudantes pré-universitários e universitários de Angola, reunindo:
+
+- **Início:** painel personalizado com progresso e atalhos rápidos.
+- **Explorar:** catálogo de universidades, faculdades, cursos e disciplinas de Angola.
+- **Biblioteca:** leitura integrada de documentos e provas anteriores com exportação em PDF.
+- **Simulados e Resultados:** provas cronometradas com correcção automática no servidor (escala de 0 a 20 valores) e estatísticas de evolução.
+- **Estúdio Gráfico Público:** modelos editáveis (Pré-Universitário, Universitário e Criação Livre), editor visual interactivo com camadas e múltiplas páginas, exportação em PNG/JPG/SVG/PDF (A4), galeria pública comunitária e controlo de privacidade (Privado, Por ligação e Público).
+- **Perfil:** gestão de conta, favoritos, histórico de leitura, downloads e notas pessoais.
+- **Administração:** gestão editorial, aprovações e moderação de conteúdos.
+
+## Stack Tecnológica
+
+- **Frontend:** React, TypeScript, Vite e Tailwind CSS
+- **Backend:** Node.js, Express e TypeScript
+- **Base de Dados:** PostgreSQL (Cloud SQL) com Drizzle ORM
+- **Autenticação:** Firebase Authentication (Email/Palavra-passe e Google)

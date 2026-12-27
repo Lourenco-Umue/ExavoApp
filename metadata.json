@@ -1,0 +1,8 @@
+{
+  "name": "Remix SaberAO — Protótipo Académico",
+  "description": "Design system completo e protótipo interativo do ecossistema educacional digital para estudantes pré-universitários e universitários de Angola (63 ecrãs mobile e 22 ecrãs administrativos).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
